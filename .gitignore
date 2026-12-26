@@ -1,0 +1,29 @@
+# Python
+__pycache__/
+*.pyc
+.venv/
+.ipynb_checkpoints/
+
+# MATLAB / Octave
+*.asv
+*.m~
+octave-workspace
+slprj/
+
+# C++
+build/
+*.o
+*.exe
+*.out
+
+# Large simulation output
+*.vtk
+*.vtu
+*.cas.h5
+*.dat.h5
+processor*/
+
+# Editors and system
+.vscode/
+.DS_Store
+Thumbs.db
