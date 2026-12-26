@@ -22,7 +22,6 @@ Halving the spacing cuts the error about four times, so the scheme is second ord
 ## To add
 
 - [ ] Discrete equation, derived by hand
-- [ ] `heat_2d.m`
 - [ ] `heat_2d.py`
-- [ ] Error table from both codes
+- [ ] Error table on the four grids above
 - [ ] What went wrong, and how it was fixed

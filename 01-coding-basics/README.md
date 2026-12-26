@@ -2,7 +2,7 @@
 
 | Task | Language | Status |
 | --- | --- | --- |
-| [1D steady heat conduction](heat-1d) | MATLAB | Next |
-| [2D steady heat conduction](heat-2d) | MATLAB, then Python | Planned |
+| [1D steady heat conduction](heat-1d) | Python | Next |
+| [2D steady heat conduction](heat-2d) | Python | Planned |
 
-The phase is finished when the MATLAB and Python versions of the 2D solver give the same numbers.
+The phase is finished when halving the grid spacing in the 2D solver cuts the error about four times.

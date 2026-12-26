@@ -8,7 +8,7 @@ Each solver here follows the same three steps: derive the equations, write the c
 
 | Phase | Folder | Planned | Finished when | Status |
 | --- | --- | --- | --- | --- |
-| 1. Coding basics | [`01-coding-basics`](01-coding-basics) | Jan–Feb 2027 | 2D heat solver agrees in MATLAB and Python | Next |
+| 1. Coding basics | [`01-coding-basics`](01-coding-basics) | Jan–Feb 2027 | 2D heat solver error falls four times when the spacing is halved | Next |
 | 2. Numerical methods | `02-numerical-methods` | Mar–May 2027 | Own LU, RK45 and conjugate gradient solvers pass their checks | Planned |
 | 3. First CFD codes | `03-first-cfd-codes` | Jun–Aug 2027 | Cavity matches Ghia et al. (1982); shock tube matches Sod | Planned |
 | 4. C++ | `04-cpp` | Sep–Oct 2027 | C++ cavity solver passes its tests | Planned |

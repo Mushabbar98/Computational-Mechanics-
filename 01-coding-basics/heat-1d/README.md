@@ -21,6 +21,6 @@ Central differences are exact for a parabola, so the error stays at round-off on
 ## To add
 
 - [ ] Discrete equation for an interior node, derived by hand
-- [ ] `heat_1d.m`
+- [ ] `heat_1d.py`
 - [ ] Plot of the numerical and exact solutions
 - [ ] What went wrong, and how it was fixed
