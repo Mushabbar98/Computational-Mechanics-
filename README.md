@@ -18,7 +18,7 @@ Each solver here follows the same three steps: derive the equations, write the c
 | 8. Specialism | `08-specialism` | Oct–Dec 2028 | Technical report or paper draft | Planned |
 | 9. Reentry and particle methods | `09-reentry-particles` | Jan–Jun 2029 | Own DSMC code and a blunt-body case | Planned |
 
-A folder is added when its phase starts.
+A folder is added when its phase starts. The full list of projects is in [PROJECTS.md](PROJECTS.md).
 
 ## Rules for every solver
 
