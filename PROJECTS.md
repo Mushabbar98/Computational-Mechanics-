@@ -7,7 +7,7 @@
 - [ ] **1. [1D steady heat conduction](01-coding-basics/heat-1d)**: matches the exact line and parabola
 - [ ] **2. [2D steady heat conduction](01-coding-basics/heat-2d)**: error falls 4 times when the spacing is halved
 - [ ] 3. 1D transient heat conduction, explicit: stable up to r = 0.5, unstable above it
-- [ ] 4. Projectile with drag: matches the exact path when drag is zero
+- [x] 4. [Projectile with drag](01-coding-basics/projectile): matches the exact path when drag is zero
 
 ## Level 2: Numerical methods
 
