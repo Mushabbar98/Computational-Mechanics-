@@ -11,7 +11,7 @@
 
 ## Level 2: Numerical methods
 
-- [ ] 5. Root finders (bisection, secant, Newton): Newton's correct digits roughly double each step
+- [x] 5. Root finders (bisection, secant, Newton): Newton's correct digits roughly double each step
 - [ ] **6. LU solver**: residual is near round-off
 - [ ] **7. RK4 and adaptive RK45**: measured order matches theory
 - [ ] 8. Jacobi, Gauss–Seidel and SOR: same answer as LU, iterations compared
